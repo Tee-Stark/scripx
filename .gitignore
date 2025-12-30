@@ -1,0 +1,14 @@
+# Binaries
+slidesdownloader
+*.exe
+
+# Chrome user data
+.chrome-data/
+
+# Downloaded files
+*.pdf
+*.ppt
+*.pptx
+
+# Go
+go.sum
